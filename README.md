@@ -1,5 +1,5 @@
-# GitHub Pages R28
+# GitHub Pages R29
 
-Pasang pasangan Code.gs/Index.html dari akar ZIP. cekVersiDashboard: MP-1211-R28. Pastikan MASTER memiliki Type, lalu jalankan prepareDlcReportSnapshot sekali sebagai pengelola. Tunggu ready:true; masterDealers adalah total 3S. Deploy New version pada /exec aktif.
+Pasang Code.gs dan Index.html dari akar ZIP di Apps Script. Cek versi **MP-2711-R29** (7 menu), jalankan **prepareLeadsOnlineSnapshot** sekali, lalu Deploy New version pada /exec yang sama.
 
-Ganti index.html, app.js, style.css Pages; pertahankan config.js dan CNAME. Tunggu deployment selesai. Website ui-1211-r28. Lihat README.txt/PANDUAN_DLC.md; hanya snapshot DLC yang perlu disiapkan ulang.
+Perbarui `index.html`, `app.js`, dan `style.css` pada Pages. Pertahankan `config.js` dan `CNAME` milik Anda. Versi wrapper: **ui-2711-r29**. Lihat README.txt dan PANDUAN_LEADS_ONLINE.md di akar ZIP untuk konfigurasi Sheet LEADS.
