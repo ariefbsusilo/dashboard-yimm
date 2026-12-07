@@ -14,7 +14,7 @@
 /* Keep the embedded menu above the iPhone home indicator and the help above the tab bar. */
 @media(max-width:760px){iframe{height:calc(100% - env(safe-area-inset-bottom,0px))}.help{bottom:calc(86px + env(safe-area-inset-bottom,0px));left:10px}.help>summary{width:32px;height:32px}.login-overlay{padding:16px}.login-card{max-height:calc(100dvh - 32px);overflow:auto;padding:24px}.login-card h1{font-size:25px}#googleLogin{min-height:48px;font-size:16px}.login-retry{min-height:44px}.help-menu{max-height:60dvh;overflow:auto}}
 
-/* The sign-in portal and the embedded dashboard share the R34 palette. */
+/* Sign-in portal shares the dashboard palette. */
 :root{
  --page:#edf2f8;--surface:#fff;--ink:#172b48;--muted:#526782;--line:#dbe4f1;
  --portal-accent:#204da5;--portal-accent-hover:#173e8c;--portal-shadow:0 28px 88px #102b5826;
